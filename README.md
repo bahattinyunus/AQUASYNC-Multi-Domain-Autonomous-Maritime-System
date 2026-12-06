@@ -174,3 +174,7 @@ Bu proje **MIT Lisansı** altında lisanslanmıştır ve bu kapsamda korunmaktad
 [Başa Dön ↑](#-project-aquasync)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
